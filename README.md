@@ -9,7 +9,7 @@
 <h2>Application Preview</h2>
 
 <p align="center">
-  <img src="assets/nemoran-ui.png" alt="NEMORAN 3D editor and rendering interface" width="100%">
+  <img src="nemoran-ui.png" alt="NEMORAN interface" width="100%">
 </p>
 
 <h2>3D Scene Editor</h2>
